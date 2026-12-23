@@ -83,7 +83,7 @@
           "tooltipText": "%AddClassConstructorsCommand.ToolTipText%",
           "flags": "None",
           "appliesWhen": {
-            "identifier": "84049c1420bf467488b8d5d4299a998b",
+            "identifier": "136bc01e98924ef8bc9a7e022dd2c5de",
             "expression": "c0",
             "terms": {
               "c0": "ClientContext:Shell.ActiveEditorContentType=CSharp"
@@ -92,7 +92,7 @@
           "shortcuts": [
             {
               "mod1": "Control",
-              "key1": "4",
+              "key1": "1",
               "mod2": "Control",
               "key2": "4",
               "context": "{5EFC7975-14BC-11CF-9B2B-00AA00573819}"
@@ -106,7 +106,7 @@
           "tooltipText": "%FormatXmlDocCommentsCommand.ToolTipText%",
           "flags": "None",
           "appliesWhen": {
-            "identifier": "857699c9e21f49c4bd9141f963326092",
+            "identifier": "af978b06b14641e09d7fae8297e1171a",
             "expression": "c0",
             "terms": {
               "c0": "ClientContext:Shell.ActiveEditorContentType=CSharp"
@@ -129,7 +129,7 @@
           "tooltipText": "%GenerateCreateFromMappingCommand.ToolTipText%",
           "flags": "None",
           "appliesWhen": {
-            "identifier": "440c45f0ff4842648f9f4b2be68821d7",
+            "identifier": "01d77bf8f33d4c39b0a2d5ab1b03924d",
             "expression": "c0",
             "terms": {
               "c0": "ClientContext:Shell.ActiveEditorContentType=CSharp"
@@ -138,7 +138,7 @@
           "shortcuts": [
             {
               "mod1": "Control",
-              "key1": "6",
+              "key1": "1",
               "mod2": "Control",
               "key2": "6",
               "context": "{5EFC7975-14BC-11CF-9B2B-00AA00573819}"
@@ -152,7 +152,7 @@
           "tooltipText": "%MakePropertiesPrivateSetCommand.ToolTipText%",
           "flags": "None",
           "appliesWhen": {
-            "identifier": "01452c03d2ab48a596be4ae15ad4c072",
+            "identifier": "61aa3daa3af4439cb34b564dbf7852e5",
             "expression": "c0",
             "terms": {
               "c0": "ClientContext:Shell.ActiveEditorContentType=CSharp"
@@ -161,7 +161,7 @@
           "shortcuts": [
             {
               "mod1": "Control",
-              "key1": "2",
+              "key1": "1",
               "mod2": "Control",
               "key2": "2",
               "context": "{5EFC7975-14BC-11CF-9B2B-00AA00573819}"
@@ -175,7 +175,7 @@
           "tooltipText": "%MakePropertiesPublicSetCommand.ToolTipText%",
           "flags": "None",
           "appliesWhen": {
-            "identifier": "e98b53c6beb741df9251290fc418d2a0",
+            "identifier": "a83b3ee20b3c4d4289d833ba67523e09",
             "expression": "c0",
             "terms": {
               "c0": "ClientContext:Shell.ActiveEditorContentType=CSharp"
@@ -184,7 +184,7 @@
           "shortcuts": [
             {
               "mod1": "Control",
-              "key1": "3",
+              "key1": "1",
               "mod2": "Control",
               "key2": "3",
               "context": "{5EFC7975-14BC-11CF-9B2B-00AA00573819}"
@@ -198,7 +198,7 @@
           "tooltipText": "%RemovePropertyAttributesCommand.ToolTipText%",
           "flags": "None",
           "appliesWhen": {
-            "identifier": "1c8e015793ea4c3683a91f3337a10e95",
+            "identifier": "0ca80f3797be4e9cb0509b1e7c62c912",
             "expression": "c0",
             "terms": {
               "c0": "ClientContext:Shell.ActiveEditorContentType=CSharp"
@@ -207,7 +207,7 @@
           "shortcuts": [
             {
               "mod1": "Control",
-              "key1": "5",
+              "key1": "1",
               "mod2": "Control",
               "key2": "5",
               "context": "{5EFC7975-14BC-11CF-9B2B-00AA00573819}"
@@ -221,7 +221,7 @@
           "tooltipText": "%RemoveUnnecessaryBlankLinesCommand.ToolTipText%",
           "flags": "None",
           "appliesWhen": {
-            "identifier": "94b4590eccde43f38f6e9fcd29c15c42",
+            "identifier": "7bd4fa7fb763481eb23f6fa9fa0b6b47",
             "expression": "c0",
             "terms": {
               "c0": "ClientContext:Shell.ActiveEditorContentType=CSharp"
@@ -230,7 +230,7 @@
           "shortcuts": [
             {
               "mod1": "Control",
-              "key1": "7",
+              "key1": "1",
               "mod2": "Control",
               "key2": "7",
               "context": "{5EFC7975-14BC-11CF-9B2B-00AA00573819}"

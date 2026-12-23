@@ -1,0 +1,18 @@
+{
+  "FormatXmlDocCommentsCommand.DisplayName": "格式化 XML 文档注释",
+  "FormatXmlDocCommentsCommand.ToolTipText": "将多行 XML 文档注释压缩为紧凑的单行格式。默认快捷键：Ctrl+1, Ctrl+1。可在“工具 > 选项 > 环境 > 键盘”中自定义。",
+  "MakePropertiesPrivateSetCommand.DisplayName": "属性 Setter 设为私有",
+  "MakePropertiesPrivateSetCommand.ToolTipText": "将当前类中所有具有公有 setter 的属性改为 private set。请将光标置于目标类内。默认快捷键：Ctrl+1, Ctrl+2。可在“工具 > 选项 > 环境 > 键盘”中自定义。",
+  "MakePropertiesPublicSetCommand.DisplayName": "属性 Setter 设为公有",
+  "MakePropertiesPublicSetCommand.ToolTipText": "将当前类中所有具有私有 setter 的属性改为公有 set。请将光标置于目标类内。默认快捷键：Ctrl+1, Ctrl+3。可在“工具 > 选项 > 环境 > 键盘”中自定义。",
+  "AddClassConstructorsCommand.DisplayName": "为类添加构造函数",
+  "AddClassConstructorsCommand.ToolTipText": "当类没有构造函数时，添加一个私有无参构造函数和一个为所有属性赋值的公有构造函数。请将光标置于目标类内。默认快捷键：Ctrl+1, Ctrl+4。可在“工具 > 选项 > 环境 > 键盘”中自定义。",
+  "RemovePropertyAttributesCommand.DisplayName": "移除属性特性",
+  "RemovePropertyAttributesCommand.ToolTipText": "从当前类的所有属性中移除 Required、StringLength、MaxLength、MinLength、Display 和 Description 特性。请将光标置于目标类内。默认快捷键：Ctrl+1, Ctrl+5。可在“工具 > 选项 > 环境 > 键盘”中自定义。",
+  "GenerateCreateFromMappingCommand.DisplayName": "生成 CreateFrom 映射",
+  "GenerateCreateFromMappingCommand.ToolTipText": "为空的静态 CreateFrom 方法生成属性映射代码，依据参数类型与返回类型之间的同名属性进行匹配。源类型通过读取解决方案中引用项目的 .cs 文件解析。请将光标置于空方法体内。默认快捷键：Ctrl+1, Ctrl+6。可在“工具 > 选项 > 环境 > 键盘”中自定义。",
+  "GenerateCreateFromMappingCommand.FailureGeneric": "无法生成 CreateFrom 映射。请将光标置于空的静态 CreateFrom 方法体内，生成解决方案后重试。",
+  "GenerateCreateFromMappingCommand.FailureSaveDocument": "无法确定文件路径。请将文档保存到磁盘后重试。",
+  "RemoveUnnecessaryBlankLinesCommand.DisplayName": "移除多余空白行",
+  "RemoveUnnecessaryBlankLinesCommand.ToolTipText": "移除当前类型内无意义的空白行：删除文档注释、特性与成员声明之间的空行，并将成员之间的空行压缩为一行。请将光标置于目标类型内。默认快捷键：Ctrl+1, Ctrl+7。可在“工具 > 选项 > 环境 > 键盘”中自定义。"
+}

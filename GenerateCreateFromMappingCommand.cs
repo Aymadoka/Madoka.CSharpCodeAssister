@@ -29,7 +29,7 @@ namespace Madoka.CSharpCodeAssister
             {
                 new(
                     ModifierKey.Control,
-                    Key.D6,
+                    Key.D1,
                     ModifierKey.Control,
                     Key.D6,
                     TextEditorContext),

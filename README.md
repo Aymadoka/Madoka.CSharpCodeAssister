@@ -9,12 +9,12 @@ Visual Studio 17.14+ 扩展，提供一组 C# 类成员编辑工具，帮助开�
 | 快捷键 | 命令 | 说明 |
 | --- | --- | --- |
 | `Ctrl+1+1` | 格式化 XML 注释 | 将多行 XML 文档注释压缩为单行 |
-| `Ctrl+2+2` | 属性私有化 setter | 将类内属性 `set` 改为 `private set` |
-| `Ctrl+3+3` | 属性公有化 setter | 将类内属性 `private set` 改为 `set` |
-| `Ctrl+4+4` | 生成构造函数 | 生成私有空构造函数 + 含全部可赋值属性参数的公有构造函数 |
-| `Ctrl+5+5` | 移除属性特性 | 移除 `Required`、`StringLength`、`MaxLength`、`MinLength`、`Display`、`Description` 等特性 |
-| `Ctrl+6+6` | 生成 CreateFrom 映射 | 在空 `CreateFrom` 方法内生成源类型到目标类型的属性映射代码 |
-| `Ctrl+7+7` | 移除多余空白行 | 移除当前类型内文档注释、特性与成员声明之间的空行，并将成员之间的空行压缩为一行 |
+| `Ctrl+1+2` | 属性私有化 setter | 将类内属性 `set` 改为 `private set` |
+| `Ctrl+1+3` | 属性公有化 setter | 将类内属性 `private set` 改为 `set` |
+| `Ctrl+1+4` | 生成构造函数 | 生成私有空构造函数 + 含全部可赋值属性参数的公有构造函数 |
+| `Ctrl+1+5` | 移除属性特性 | 移除 `Required`、`StringLength`、`MaxLength`、`MinLength`、`Display`、`Description` 等特性 |
+| `Ctrl+1+6` | 生成 CreateFrom 映射 | 在空 `CreateFrom` 方法内生成源类型到目标类型的属性映射代码 |
+| `Ctrl+1+7` | 移除多余空白行 | 移除当前类型内文档注释、特性与成员声明之间的空行，并将成员之间的空行压缩为一行 |
 
 所有命令也可通过 **扩展(Extensions) 菜单**触发。
 
