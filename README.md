@@ -14,6 +14,7 @@ Visual Studio 17.14+ 扩展，提供一组 C# 类成员编辑工具，帮助开�
 | `Ctrl+4+4` | 生成构造函数 | 生成私有空构造函数 + 含全部可赋值属性参数的公有构造函数 |
 | `Ctrl+5+5` | 移除属性特性 | 移除 `Required`、`StringLength`、`MaxLength`、`MinLength`、`Display`、`Description` 等特性 |
 | `Ctrl+6+6` | 生成 CreateFrom 映射 | 在空 `CreateFrom` 方法内生成源类型到目标类型的属性映射代码 |
+| `Ctrl+7+7` | 移除多余空白行 | 移除当前类型内文档注释、特性与成员声明之间的空行，并将成员之间的空行压缩为一行 |
 
 所有命令也可通过 **扩展(Extensions) 菜单**触发。
 
@@ -39,7 +40,7 @@ dotnet build Madoka.CSharpCodeAssister.csproj -c Release
 ```
 Madoka.CSharpCodeAssister/
 ├── Extension.cs                        # 扩展入口点与元数据
-├── *.Command.cs                        # 六个命令入口（VS 命令层）
+├── *.Command.cs                        # 七个命令入口（VS 命令层）
 ├── ClassConstructorGenerator.cs        # 构造函数生成逻辑
 ├── CreateFromMappingGenerator.cs       # CreateFrom 映射生成逻辑
 ├── CreateFromSourceFileResolver.cs     # 跨项目源文件解析
@@ -48,6 +49,7 @@ Madoka.CSharpCodeAssister/
 ├── Property*SetterConverter.cs         # setter 可见性转换逻辑
 ├── ClassSpanFinder.cs                  # 基于 Roslyn 的类型范围定位
 ├── XmlDocCommentFormatter.cs           # XML 注释格式化逻辑
+├── UnnecessaryBlankLineRemover.cs      # 移除多余空白行逻辑
 ├── .vsextension/                       # 扩展清单
 └── _verify/                            # 独立验证控制台程序
 ```

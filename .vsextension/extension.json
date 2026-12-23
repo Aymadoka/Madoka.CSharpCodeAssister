@@ -59,6 +59,16 @@
         },
         "priority": 0
       }
+    },
+    {
+      "controlName": "Madoka.CSharpCodeAssister.RemoveUnnecessaryBlankLinesCommand",
+      "parent": {
+        "legacyParentId": {
+          "guid": "d309f791-903f-11d0-9efc-00a0c911004f",
+          "id": 24576
+        },
+        "priority": 0
+      }
     }
   ],
   "commandSets": [
@@ -73,7 +83,7 @@
           "tooltipText": "%AddClassConstructorsCommand.ToolTipText%",
           "flags": "None",
           "appliesWhen": {
-            "identifier": "f4e805e76fa547548e976a8a446a377d",
+            "identifier": "84049c1420bf467488b8d5d4299a998b",
             "expression": "c0",
             "terms": {
               "c0": "ClientContext:Shell.ActiveEditorContentType=CSharp"
@@ -96,7 +106,7 @@
           "tooltipText": "%FormatXmlDocCommentsCommand.ToolTipText%",
           "flags": "None",
           "appliesWhen": {
-            "identifier": "1adae4448f9b4d61a7e4f1caf37e0bee",
+            "identifier": "857699c9e21f49c4bd9141f963326092",
             "expression": "c0",
             "terms": {
               "c0": "ClientContext:Shell.ActiveEditorContentType=CSharp"
@@ -119,7 +129,7 @@
           "tooltipText": "%GenerateCreateFromMappingCommand.ToolTipText%",
           "flags": "None",
           "appliesWhen": {
-            "identifier": "1bb59ba677814fe7a6b23cfe73442ed8",
+            "identifier": "440c45f0ff4842648f9f4b2be68821d7",
             "expression": "c0",
             "terms": {
               "c0": "ClientContext:Shell.ActiveEditorContentType=CSharp"
@@ -142,7 +152,7 @@
           "tooltipText": "%MakePropertiesPrivateSetCommand.ToolTipText%",
           "flags": "None",
           "appliesWhen": {
-            "identifier": "3b59c7965c434ec3abb1e361e46d103f",
+            "identifier": "01452c03d2ab48a596be4ae15ad4c072",
             "expression": "c0",
             "terms": {
               "c0": "ClientContext:Shell.ActiveEditorContentType=CSharp"
@@ -165,7 +175,7 @@
           "tooltipText": "%MakePropertiesPublicSetCommand.ToolTipText%",
           "flags": "None",
           "appliesWhen": {
-            "identifier": "0fb24e16f2b547b09271288d04e6bc60",
+            "identifier": "e98b53c6beb741df9251290fc418d2a0",
             "expression": "c0",
             "terms": {
               "c0": "ClientContext:Shell.ActiveEditorContentType=CSharp"
@@ -188,7 +198,7 @@
           "tooltipText": "%RemovePropertyAttributesCommand.ToolTipText%",
           "flags": "None",
           "appliesWhen": {
-            "identifier": "3c64c48d019049d799e0061ada552319",
+            "identifier": "1c8e015793ea4c3683a91f3337a10e95",
             "expression": "c0",
             "terms": {
               "c0": "ClientContext:Shell.ActiveEditorContentType=CSharp"
@@ -205,6 +215,29 @@
           ],
           "name": "Madoka.CSharpCodeAssister.RemovePropertyAttributesCommand",
           "displayName": "%RemovePropertyAttributesCommand.DisplayName%",
+          "contextProviderName": "Editor,Shell"
+        },
+        {
+          "tooltipText": "%RemoveUnnecessaryBlankLinesCommand.ToolTipText%",
+          "flags": "None",
+          "appliesWhen": {
+            "identifier": "94b4590eccde43f38f6e9fcd29c15c42",
+            "expression": "c0",
+            "terms": {
+              "c0": "ClientContext:Shell.ActiveEditorContentType=CSharp"
+            }
+          },
+          "shortcuts": [
+            {
+              "mod1": "Control",
+              "key1": "7",
+              "mod2": "Control",
+              "key2": "7",
+              "context": "{5EFC7975-14BC-11CF-9B2B-00AA00573819}"
+            }
+          ],
+          "name": "Madoka.CSharpCodeAssister.RemoveUnnecessaryBlankLinesCommand",
+          "displayName": "%RemoveUnnecessaryBlankLinesCommand.DisplayName%",
           "contextProviderName": "Editor,Shell"
         }
       ],

@@ -12,5 +12,7 @@
   "GenerateCreateFromMappingCommand.DisplayName": "Generate CreateFrom Mapping",
   "GenerateCreateFromMappingCommand.ToolTipText": "Generate property mapping code for an empty static CreateFrom method based on matching property names between the parameter type and return type. The source type is resolved by reading its .cs file from referenced projects in the solution. Place the caret inside the empty method body. Default shortcut: Ctrl+1, Ctrl+6. Customize in Tools > Options > Environment > Keyboard.",
   "GenerateCreateFromMappingCommand.FailureGeneric": "Could not generate CreateFrom mapping. Place the caret inside an empty static CreateFrom method body, then build the solution and try again.",
-  "GenerateCreateFromMappingCommand.FailureSaveDocument": "Could not determine the file path. Save the document to disk and try again."
+  "GenerateCreateFromMappingCommand.FailureSaveDocument": "Could not determine the file path. Save the document to disk and try again.",
+  "RemoveUnnecessaryBlankLinesCommand.DisplayName": "Remove Unnecessary Blank Lines",
+  "RemoveUnnecessaryBlankLinesCommand.ToolTipText": "Remove meaningless blank lines inside the current type: blank lines between documentation comments, attributes, and member declarations are removed, and blank lines between members are collapsed to one. Place the caret inside the target type. Default shortcut: Ctrl+7, Ctrl+7. Customize in Tools > Options > Environment > Keyboard."
 }
